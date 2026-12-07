@@ -81,5 +81,5 @@ A private platform where families build their family tree and preserve stories, 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
-  <sub>Open to full stack and software engineering roles · Reach me at trishakhajuria887@gmail.com</sub>
+  <sub>Open to work · Reach me at trishakhajuria887@gmail.com</sub>
 </p>
